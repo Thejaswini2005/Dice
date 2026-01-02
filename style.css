@@ -1,0 +1,24 @@
+body{
+    background-color: rgb(234, 216, 216);
+   text-align: center;
+
+}
+h1{
+color: rgb(32, 101, 113);
+font-size: 60px;
+font-style: italic;
+}
+.container div p{
+  font-size: 25px; 
+  font-style: oblique; 
+}
+
+footer{
+    clear: both;
+    margin-top: 80px;
+}
+.container{
+justify-content: center;
+display: flex;
+gap: 15px;
+}
